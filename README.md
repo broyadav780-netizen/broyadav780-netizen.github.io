@@ -12,7 +12,7 @@ Open `index.html` in a browser, or serve this folder with any static file server
 
 ## Deployment
 
-This repository is named `broyadav780-netizen.github.io`, so GitHub Pages serves the site at the live URL above. The workflow in `.github/workflows/pages.yml` deploys the root of `main` on every push and supports a manual run from the Actions tab.
+This repository is named `broyadav780-netizen.github.io`, so GitHub Pages serves the site at the live URL above. GitHub Pages uses the GitHub Actions publishing source. The workflow in `.github/workflows/pages.yml` deploys the root of `main` on every push and supports a manual run from the Actions tab.
 
 ## Update content
 
@@ -21,4 +21,5 @@ This repository is named `broyadav780-netizen.github.io`, so GitHub Pages serves
 - Edit `styles.css` to change the responsive visual design.
 
 The portfolio uses no build tool or package dependencies. Google Fonts are loaded from Google Fonts when available, with local fallbacks.
+
 
