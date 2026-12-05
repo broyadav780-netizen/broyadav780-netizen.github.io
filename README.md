@@ -1,29 +1,24 @@
 # Shivank Mishra — Portfolio
 
-A responsive, static portfolio for [Shivank Mishra](https://github.com/broyadav780-netizen), built with plain HTML, CSS, and JavaScript. The selected-work section reads public repositories from the GitHub REST API; no project descriptions, experience, or skills are fabricated.
+A responsive personal portfolio for Shivank Mishra, an Information Technology engineering student at Thakur College of Engineering & Technology in Mumbai. It highlights selected public GitHub projects, education, completed internship experience, and recognition shared on LinkedIn.
 
-## Preview locally
+**Live site:** <https://broyadav780-netizen.github.io/>  
+**GitHub:** <https://github.com/broyadav780-netizen>  
+**LinkedIn:** <https://www.linkedin.com/in/shivank-mishra-1a1550398>
 
-Open `index.html` in a browser, or serve the folder with any static file server. The repository cards need an internet connection to load GitHub's public API.
+## Run locally
 
-## Publish with GitHub Pages
+Open `index.html` in a browser, or serve this folder with any static file server. The featured repository cards load public data from GitHub's REST API, so they need an internet connection.
 
-1. Create a repository named `broyadav780-netizen.github.io` under the `broyadav780-netizen` account (or copy these files into the root of an existing Pages-enabled repository).
-2. Push the contents of this folder to the repository's `main` branch.
-3. In **Settings → Pages**, select **GitHub Actions** as the build and deployment source if it is not already selected.
-4. The included workflow deploys on every push to `main`. The site will be available at `https://broyadav780-netizen.github.io/` after the first successful run.
+## Deployment
 
-## Customize
+This repository is named `broyadav780-netizen.github.io`, so GitHub Pages serves the site at the live URL above. The workflow in `.github/workflows/pages.yml` deploys the root of `main` on every push and supports a manual run from the Actions tab.
 
-- Update the headline, location, and biography in `index.html` to match your preferred wording.
-- Add an email address to the `mailto:` links if you want direct email contact.
-- Change the repository username in `script.js` if the GitHub handle changes.
-- Add `og:image` metadata and a social preview image when one is available.
+## Update content
 
-## Project files
+- Edit `index.html` to update biography, education, experience, or recognition details.
+- Edit `script.js` to feature different repositories. The summaries correspond to the project READMEs; the card metadata comes from GitHub's API.
+- Edit `styles.css` to change the responsive visual design.
 
-- `index.html` — semantic page content and metadata
-- `styles.css` — responsive visual system, reduced-motion support, and layouts
-- `script.js` — accessible GitHub repository loading and error states
-- `.github/workflows/pages.yml` — GitHub Pages deployment
+The portfolio uses no build tool or package dependencies. Google Fonts are loaded from Google Fonts when available, with local fallbacks.
 
